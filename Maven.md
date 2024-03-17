@@ -11,7 +11,7 @@ Hint: I have no idea how to do the `libraries` part with maven, tips or a PR are
 <dependency>
     <groupId>de.itsTyrion</groupId>
     <artifactId>PluginAnnotationProcessor</artifactId>
-    <version>1.1</version>
+    <version>1.4</version>
 </dependency>
 ```
 ```xml
@@ -52,7 +52,7 @@ if you enable extensions for the plugin -->
             <annotationProcessorPath>
                 <groupId>de.itsTyrion</groupId>
                 <artifactId>PluginAnnotationProcessor</artifactId>
-                <version>1.1</version>
+                <version>1.4</version>
             </annotationProcessorPath>
         </annotationProcessorPaths>
     </configuration>
