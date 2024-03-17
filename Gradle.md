@@ -24,8 +24,8 @@ Then, pass the list to the compiler/annotation processor according to the sectio
 ```groovy
 dependencies {
     // Add your other dependencies here
-    compileOnly 'de.itsTyrion:PluginAnnotationProcessor:1.1'
-    annotationProcessor 'de.itsTyrion:PluginAnnotationProcessor:1.1'
+    compileOnly 'de.itsTyrion:PluginAnnotationProcessor:1.4'
+    annotationProcessor 'de.itsTyrion:PluginAnnotationProcessor:1.4'
 }
 
 tasks.withType(JavaCompile).configureEach {
@@ -48,8 +48,8 @@ plugins {
 
 dependencies {
     // Add your other dependencies here
-    compileOnly 'de.itsTyrion:PluginAnnotationProcessor:1.1'
-    kapt 'de.itsTyrion:PluginAnnotationProcessor:1.1'
+    compileOnly 'de.itsTyrion:PluginAnnotationProcessor:1.4'
+    kapt 'de.itsTyrion:PluginAnnotationProcessor:1.4'
 }
 
 kapt.arguments {
