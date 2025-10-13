@@ -5,7 +5,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 import de.itsTyrion.pluginAnnotation.bukkit.BukkitPlugin;
 
-@Plugin(
+@BukkitPlugin(
         name = "MyPlugin",
         description = "Awesome Bukkit plugin",
         authors = {"Your Name"},
@@ -22,7 +22,7 @@ import net.md_5.bungee.api.plugin.Plugin;
 
 import de.itsTyrion.pluginAnnotation.bungee.BungeePlugin;
 
-@Plugin(
+@BungeePlugin(
         name = "MyPlugin",
         description = "Awesome Bungee/Waterfall plugin",
         author = "Your Name",
@@ -41,7 +41,7 @@ import net.md_5.bungee.api.plugin.Plugin;
 import de.itsTyrion.pluginAnnotation.velocity.VelocityPlugin;
 import de.itsTyrion.pluginAnnotation.velocity.Dependency;
 
-@Plugin(
+@VelocityPlugin(
         name = "MyPlugin",
         description = "Awesome Bungee/Waterfall plugin",
         author = "Your Name",
